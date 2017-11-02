@@ -1,0 +1,2 @@
+- Fig. 3 can vary when using multiple ranks or different architectures. [092e33b](https://github.com/HPAC/lammps-tersoff-vector/commit/092e33b70c53b71310bc93c51e89d1f48cc1b870) fixes an issue, afterwards the plot is a lot flatter, leading to a very noisy plot when zoomed in due to only variation in the last digit.
+- Fig. 5 WM mixed should read 1.043.
